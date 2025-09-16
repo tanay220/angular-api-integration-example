@@ -1,0 +1,11 @@
+
+<table>
+<thead><tr><th>login</th><th>Image</th></tr></thead>
+<tbody>
+<tr *ngFor="let user of users">
+  <td>{{user.login}}</td>
+  <td><img class="profile" [src]="user.avatar_url" /></td>
+</tr>
+</tbody>
+</table>
+<router-outlet></router-outlet>
